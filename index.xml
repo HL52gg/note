@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>欢迎来到 Yang&#39;s Blogs! :tada: on </title>
+    <link>http://localhost:1313/note/</link>
+    <description>Recent content in 欢迎来到 Yang&#39;s Blogs! :tada: on </description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>zh-cn</language>
+    <copyright>© 2026 Yang</copyright>
+    <lastBuildDate>Fri, 27 Mar 2026 12:22:06 +0800</lastBuildDate><atom:link href="http://localhost:1313/note/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>概率论基础</title>
+      <link>http://localhost:1313/note/docs/probability_theory/basic/</link>
+      <pubDate>Fri, 27 Mar 2026 12:22:06 +0800</pubDate>
+      
+      <guid>http://localhost:1313/note/docs/probability_theory/basic/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>闭包、内部与边界</title>
+      <link>http://localhost:1313/note/docs/general_topology/closures_interiors_boundaries/</link>
+      <pubDate>Mon, 23 Jun 2025 12:46:09 +0800</pubDate>
+      
+      <guid>http://localhost:1313/note/docs/general_topology/closures_interiors_boundaries/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>集合上的拓扑</title>
+      <link>http://localhost:1313/note/docs/general_topology/topology_on_set/</link>
+      <pubDate>Thu, 19 Jun 2025 16:05:22 +0800</pubDate>
+      
+      <guid>http://localhost:1313/note/docs/general_topology/topology_on_set/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>范数与度量</title>
+      <link>http://localhost:1313/note/docs/general_topology/norms_metrics/</link>
+      <pubDate>Tue, 17 Jun 2025 13:13:50 +0800</pubDate>
+      
+      <guid>http://localhost:1313/note/docs/general_topology/norms_metrics/</guid>
+      <description></description>
+      
+    </item>
+    
+  </channel>
+</rss>

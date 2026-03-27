@@ -1,0 +1,1558 @@
+<!doctype html>
+<html
+  lang="zh-cn"
+  dir="ltr"
+  class="scroll-smooth"
+  data-default-appearance="dark"
+  data-auto-appearance="false"><head><script src="/note/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=note/livereload" data-no-instant defer></script>
+  <meta charset="utf-8">
+  
+    <meta http-equiv="content-language" content="zh-cn">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <meta name="theme-color">
+
+  
+  
+    <title>集合上的拓扑 &middot; </title>
+    <meta name="title" content="集合上的拓扑 &middot; ">
+  
+
+  
+  
+  
+    <meta name="keywords" content=",">
+  
+  
+  
+  <link rel="canonical" href="http://localhost:1313/note/docs/general_topology/topology_on_set/">
+  
+
+  
+  
+    <meta name="author" content="Yang">
+  
+  
+
+  
+  <meta property="og:url" content="http://localhost:1313/note/docs/general_topology/topology_on_set/">
+  <meta property="og:title" content="集合上的拓扑">
+  <meta property="og:locale" content="zh_cn">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="docs">
+    <meta property="article:published_time" content="2025-06-19T16:05:22+08:00">
+    <meta property="article:modified_time" content="2025-06-19T16:05:22+08:00">
+      <meta property="og:see_also" content="http://localhost:1313/note/docs/general_topology/closures_interiors_boundaries/">
+      <meta property="og:see_also" content="http://localhost:1313/note/docs/general_topology/norms_metrics/">
+
+  
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="集合上的拓扑">
+
+  
+  
+  
+  
+    
+      
+    
+  
+    
+      
+    
+  
+    
+      
+    
+  
+  
+    
+  
+
+  
+  
+  
+  
+  
+  
+
+  
+
+  
+  
+  
+  
+  
+  
+  
+    
+  
+  
+    
+  
+  
+  <link
+    type="text/css"
+    rel="stylesheet"
+    href="/note/css/main.bundle.min.f8daa96c63392a74d49a7e2a7733790f3c97791e97c12eb4874108ac1511ae564b181e4018d2edf172788ea87cb311c29a340dea496a0ebb764b1d4da444d4a9.css"
+    integrity="sha512-&#43;NqpbGM5KnTUmn4qdzN5DzyXeR6XwS60h0EIrBURrlZLGB5AGNLt8XJ4jqh8sxHCmjQN6klqDrt2Sx1NpETUqQ==">
+
+  
+  
+  <script
+    type="text/javascript"
+    src="/note/js/appearance.min.6f41174b3a05b680820fe08cadbfa5fb7a7ca347b76a0955cdc68b9d8aca1ce24f0547e138cea33bcc7904d551a90afcb1cc7f2d9fe8557075d501419046c08c.js"
+    integrity="sha512-b0EXSzoFtoCCD&#43;CMrb&#43;l&#43;3p8o0e3aglVzcaLnYrKHOJPBUfhOM6jO8x5BNVRqQr8scx/LZ/oVXB11QFBkEbAjA=="></script>
+  
+  
+  
+  
+  
+    
+    <script
+      type="text/javascript"
+      src="/note/js/zen-mode.min.9814dee9614d32aeb56239d118edfe20acd6231424f9b19c2dd48835038414130a5e946c0d1c9087d60e60e31840c9babfd217e3d4b95643dc8d651a71ccdf4a.js"
+      integrity="sha512-mBTe6WFNMq61YjnRGO3&#43;IKzWIxQk&#43;bGcLdSINQOEFBMKXpRsDRyQh9YOYOMYQMm6v9IX49S5VkPcjWUacczfSg=="></script>
+  
+  
+    
+    <script src="/note/lib/zoom/zoom.min.umd.a527109b68c082a70f3697716dd72a9d5aa8b545cf800cecbbc7399f2ca6f6e0ce3e431f2062b48bbfa47c9ea42822714060bef309be073f49b9c0e30d318d7b.js" integrity="sha512-pScQm2jAgqcPNpdxbdcqnVqotUXPgAzsu8c5nyym9uDOPkMfIGK0i7&#43;kfJ6kKCJxQGC&#43;8wm&#43;Bz9JucDjDTGNew=="></script>
+  
+
+  
+  
+  
+    
+  
+  
+    
+  
+  
+    
+  
+  
+  
+  
+  
+  
+    
+    <script
+      defer
+      type="text/javascript"
+      id="script-bundle"
+      src="/note/js/main.bundle.min.6b483bdc9246a18b35259ce2a40e363ade34a01edf2f3a31094f0a396844e75f863d18735a89b85ee8301f2dfdb9e471bdf47c44483d4b8f0d6eb93701873824.js"
+      integrity="sha512-a0g73JJGoYs1JZzipA42Ot40oB7fLzoxCU8KOWhE51&#43;GPRhzWom4XugwHy39ueRxvfR8REg9S48Nbrk3AYc4JA=="
+      data-copy="复制"
+      data-copied="已复制"></script>
+  
+
+  
+  
+
+
+
+
+
+
+
+  
+  
+  <link
+    type="text/css"
+    rel="stylesheet"
+    href="/note/lib/katex/katex.min.4bbb5d4cfaa4d81288785fa5e392ed552bab330fdcc72efec65440514ff7bb1849b890cbcfc5bfbce84e8829a0494c3f729d1d5830289c0e0964131a41bc574b.css"
+    integrity="sha512-S7tdTPqk2BKIeF&#43;l45LtVSurMw/cxy7&#43;xlRAUU/3uxhJuJDLz8W/vOhOiCmgSUw/cp0dWDAonA4JZBMaQbxXSw==">
+  
+  
+  
+  <script
+    defer
+    type="text/javascript"
+    src="/note/js/katex.bundle.9c6e888a180e98e837aff804d18abf2bd8cde4659fd50f3f2660f35d92470ddb4314e9f7ca5325a36b14bb535481c83f6cc7224793e1be163730c169b6bf22e1.js"
+    integrity="sha512-nG6IihgOmOg3r/gE0Yq/K9jN5GWf1Q8/JmDzXZJHDdtDFOn3ylMlo2sUu1NUgcg/bMciR5PhvhY3MMFptr8i4Q=="
+    id="katex-render"></script>
+  
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+  
+
+  
+
+  
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  
+    <link rel="apple-touch-icon" sizes="180x180" href="/note/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/note/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/note/favicon-16x16.png">
+    <link rel="manifest" href="/note/site.webmanifest">
+  
+
+  
+  <script type="application/ld+json">
+  [{
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "articleSection": "文章",
+    "name": "集合上的拓扑",
+    "headline": "集合上的拓扑",
+    
+    "inLanguage": "zh-cn",
+    "url" : "http://localhost:1313/note/docs/general_topology/topology_on_set/",
+    "author" : {
+      "@type": "Person",
+      "name": "Yang"
+    },
+    "copyrightYear": "2025",
+    "dateCreated": "2025-06-19T16:05:22\u002b08:00",
+    "datePublished": "2025-06-19T16:05:22\u002b08:00",
+    
+    "dateModified": "2025-06-19T16:05:22\u002b08:00",
+    
+    "keywords": [""],
+    
+    "mainEntityOfPage": "true",
+    "wordCount": "3798"
+  }]
+  </script>
+
+
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+</head>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+    
+  
+
+
+
+
+
+
+  
+  <body class="flex flex-col h-screen m-auto leading-7 max-w-7xl px-6 sm:px-14 md:px-24 lg:px-32 text-lg bg-neutral text-neutral-900 dark:bg-neutral-800 dark:text-neutral bf-scrollbar">
+    <div id="the-top" class="absolute flex self-center">
+      <a
+        class="px-3 py-1 text-sm -translate-y-8 rounded-b-lg bg-primary-200 focus:translate-y-0 dark:bg-neutral-600"
+        href="#main-content">
+        <span class="font-bold text-primary-600 pe-2 dark:text-primary-400">&darr;</span>
+        跳过正文
+      </a>
+    </div>
+    
+    
+      <div class="min-h-[148px]"></div>
+<div class="fixed inset-x-0 z-100">
+  <div
+    id="menu-blur"
+    class="absolute opacity-0 inset-x-0 top-0 h-full single_hero_background nozoom backdrop-blur-2xl shadow-2xl bg-neutral/25 dark:bg-neutral-800/25"></div>
+  <div class="relative m-auto leading-7 max-w-7xl px-6 sm:px-14 md:px-24 lg:px-32">
+    <div class="main-menu flex items-center w-full gap-2 p-1 pl-0">
+  
+    
+    
+      <div>
+        <a href="/note/" class="flex">
+          <span class="sr-only"></span>
+          
+            <img
+              src="/note/img/logo.png"
+              width="500"
+              height="500"
+              class="logo max-h-20 max-w-20 object-scale-down object-left nozoom"
+              alt="">
+          
+        </a>
+      </div>
+    
+  
+  
+    <a href="/note/" class="text-base font-medium truncate min-w-0 shrink">
+      
+    </a>
+  
+  <div class="flex items-center ms-auto">
+    <div class="hidden md:flex">
+      <nav class="flex items-center gap-x-5 h-12">
+  
+    
+      
+  
+    <a
+      href="/note/docs/"
+      
+      class="flex items-center bf-icon-color-hover"
+      aria-label="文章"
+      title="文章">
+      
+      
+        <span class="text-base font-medium break-normal">
+          文章
+        </span>
+      
+    </a>
+  
+
+    
+      
+  
+    <a
+      href="/note/categories/"
+      
+      class="flex items-center bf-icon-color-hover"
+      aria-label="分类"
+      title="分类">
+      
+      
+        <span class="text-base font-medium break-normal">
+          分类
+        </span>
+      
+    </a>
+  
+
+    
+      
+  
+    <a
+      href="/note/tags/"
+      
+      class="flex items-center bf-icon-color-hover"
+      aria-label="标签"
+      title="标签">
+      
+      
+        <span class="text-base font-medium break-normal">
+          标签
+        </span>
+      
+    </a>
+  
+
+    
+      
+  
+    <a
+      href="/note/links/"
+      
+      class="flex items-center bf-icon-color-hover"
+      aria-label="链接"
+      title="链接">
+      
+      
+        <span class="text-base font-medium break-normal">
+          链接
+        </span>
+      
+    </a>
+  
+
+    
+  
+
+  
+
+  
+
+  
+    <button
+      id="search-button"
+      aria-label="Search"
+      class="text-base bf-icon-color-hover"
+      title="搜索 (/)">
+      <span class="relative block icon"><svg aria-hidden="true" focusable="false" data-prefix="fas" data-icon="search" class="svg-inline--fa fa-search fa-w-16" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="currentColor" d="M505 442.7L405.3 343c-4.5-4.5-10.6-7-17-7H372c27.6-35.3 44-79.7 44-128C416 93.1 322.9 0 208 0S0 93.1 0 208s93.1 208 208 208c48.3 0 92.7-16.4 128-44v16.3c0 6.4 2.5 12.5 7 17l99.7 99.7c9.4 9.4 24.6 9.4 33.9 0l28.3-28.3c9.4-9.4 9.4-24.6.1-34zM208 336c-70.7 0-128-57.2-128-128 0-70.7 57.2-128 128-128 70.7 0 128 57.2 128 128 0 70.7-57.2 128-128 128z"/></svg>
+</span>
+    </button>
+  
+
+  
+    <div class="flex items-center">
+      <button
+        id="appearance-switcher"
+        aria-label="Dark mode switcher"
+        type="button"
+        class="text-base bf-icon-color-hover">
+        <div class="flex items-center justify-center dark:hidden">
+          <span class="relative block icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="currentColor" d="M32 256c0-123.8 100.3-224 223.8-224c11.36 0 29.7 1.668 40.9 3.746c9.616 1.777 11.75 14.63 3.279 19.44C245 86.5 211.2 144.6 211.2 207.8c0 109.7 99.71 193 208.3 172.3c9.561-1.805 16.28 9.324 10.11 16.95C387.9 448.6 324.8 480 255.8 480C132.1 480 32 379.6 32 256z"/></svg>
+</span>
+        </div>
+        <div class="items-center justify-center hidden dark:flex">
+          <span class="relative block icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="currentColor" d="M256 159.1c-53.02 0-95.1 42.98-95.1 95.1S202.1 351.1 256 351.1s95.1-42.98 95.1-95.1S309 159.1 256 159.1zM509.3 347L446.1 255.1l63.15-91.01c6.332-9.125 1.104-21.74-9.826-23.72l-109-19.7l-19.7-109c-1.975-10.93-14.59-16.16-23.72-9.824L256 65.89L164.1 2.736c-9.125-6.332-21.74-1.107-23.72 9.824L121.6 121.6L12.56 141.3C1.633 143.2-3.596 155.9 2.736 164.1L65.89 256l-63.15 91.01c-6.332 9.125-1.105 21.74 9.824 23.72l109 19.7l19.7 109c1.975 10.93 14.59 16.16 23.72 9.824L256 446.1l91.01 63.15c9.127 6.334 21.75 1.107 23.72-9.822l19.7-109l109-19.7C510.4 368.8 515.6 356.1 509.3 347zM256 383.1c-70.69 0-127.1-57.31-127.1-127.1c0-70.69 57.31-127.1 127.1-127.1s127.1 57.3 127.1 127.1C383.1 326.7 326.7 383.1 256 383.1z"/></svg>
+</span>
+        </div>
+      </button>
+    </div>
+  
+</nav>
+
+
+
+    </div>
+    <div class="flex md:hidden">
+      <div class="flex items-center h-14 gap-4">
+  
+    <button
+      id="search-button-mobile"
+      aria-label="Search"
+      class="flex items-center justify-center bf-icon-color-hover"
+      title="搜索 (/)">
+      <span class="relative block icon"><svg aria-hidden="true" focusable="false" data-prefix="fas" data-icon="search" class="svg-inline--fa fa-search fa-w-16" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="currentColor" d="M505 442.7L405.3 343c-4.5-4.5-10.6-7-17-7H372c27.6-35.3 44-79.7 44-128C416 93.1 322.9 0 208 0S0 93.1 0 208s93.1 208 208 208c48.3 0 92.7-16.4 128-44v16.3c0 6.4 2.5 12.5 7 17l99.7 99.7c9.4 9.4 24.6 9.4 33.9 0l28.3-28.3c9.4-9.4 9.4-24.6.1-34zM208 336c-70.7 0-128-57.2-128-128 0-70.7 57.2-128 128-128 70.7 0 128 57.2 128 128 0 70.7-57.2 128-128 128z"/></svg>
+</span>
+    </button>
+  
+
+  
+    <button
+      id="appearance-switcher-mobile"
+      type="button"
+      aria-label="Dark mode switcher"
+      class="flex items-center justify-center text-neutral-900 hover:text-primary-600 dark:text-neutral-200 dark:hover:text-primary-400">
+      <div class="dark:hidden">
+        <span class="relative block icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="currentColor" d="M32 256c0-123.8 100.3-224 223.8-224c11.36 0 29.7 1.668 40.9 3.746c9.616 1.777 11.75 14.63 3.279 19.44C245 86.5 211.2 144.6 211.2 207.8c0 109.7 99.71 193 208.3 172.3c9.561-1.805 16.28 9.324 10.11 16.95C387.9 448.6 324.8 480 255.8 480C132.1 480 32 379.6 32 256z"/></svg>
+</span>
+      </div>
+      <div class="hidden dark:block">
+        <span class="relative block icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="currentColor" d="M256 159.1c-53.02 0-95.1 42.98-95.1 95.1S202.1 351.1 256 351.1s95.1-42.98 95.1-95.1S309 159.1 256 159.1zM509.3 347L446.1 255.1l63.15-91.01c6.332-9.125 1.104-21.74-9.826-23.72l-109-19.7l-19.7-109c-1.975-10.93-14.59-16.16-23.72-9.824L256 65.89L164.1 2.736c-9.125-6.332-21.74-1.107-23.72 9.824L121.6 121.6L12.56 141.3C1.633 143.2-3.596 155.9 2.736 164.1L65.89 256l-63.15 91.01c-6.332 9.125-1.105 21.74 9.824 23.72l109 19.7l19.7 109c1.975 10.93 14.59 16.16 23.72 9.824L256 446.1l91.01 63.15c9.127 6.334 21.75 1.107 23.72-9.822l19.7-109l109-19.7C510.4 368.8 515.6 356.1 509.3 347zM256 383.1c-70.69 0-127.1-57.31-127.1-127.1c0-70.69 57.31-127.1 127.1-127.1s127.1 57.3 127.1 127.1C383.1 326.7 326.7 383.1 256 383.1z"/></svg>
+</span>
+      </div>
+    </button>
+  
+
+  
+    <input type="checkbox" id="mobile-menu-toggle" autocomplete="off" class="hidden peer">
+    <label for="mobile-menu-toggle" class="flex items-center justify-center cursor-pointer bf-icon-color-hover">
+      <span class="relative block icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path fill="currentColor" d="M0 96C0 78.33 14.33 64 32 64H416C433.7 64 448 78.33 448 96C448 113.7 433.7 128 416 128H32C14.33 128 0 113.7 0 96zM0 256C0 238.3 14.33 224 32 224H416C433.7 224 448 238.3 448 256C448 273.7 433.7 288 416 288H32C14.33 288 0 273.7 0 256zM416 448H32C14.33 448 0 433.7 0 416C0 398.3 14.33 384 32 384H416C433.7 384 448 398.3 448 416C448 433.7 433.7 448 416 448z"/></svg>
+</span>
+    </label>
+
+    <div
+      role="dialog"
+      aria-modal="true"
+      style="scrollbar-gutter: stable;"
+      class="fixed inset-0 z-50 invisible overflow-y-auto px-6 py-20 opacity-0 transition-[opacity,visibility] duration-300 peer-checked:visible peer-checked:opacity-100 bg-neutral-50/97 dark:bg-neutral-900/99
+      bf-scrollbar">
+      <label
+        for="mobile-menu-toggle"
+        class="fixed end-8 top-5 flex items-center justify-center z-50 h-12 w-12 cursor-pointer select-none rounded-full bf-icon-color-hover border bf-border-color bf-border-color-hover bg-neutral-50 dark:bg-neutral-900">
+        <span class="relative block icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><path fill="currentColor" d="M310.6 361.4c12.5 12.5 12.5 32.75 0 45.25C304.4 412.9 296.2 416 288 416s-16.38-3.125-22.62-9.375L160 301.3L54.63 406.6C48.38 412.9 40.19 416 32 416S15.63 412.9 9.375 406.6c-12.5-12.5-12.5-32.75 0-45.25l105.4-105.4L9.375 150.6c-12.5-12.5-12.5-32.75 0-45.25s32.75-12.5 45.25 0L160 210.8l105.4-105.4c12.5-12.5 32.75-12.5 45.25 0s12.5 32.75 0 45.25l-105.4 105.4L310.6 361.4z"/></svg>
+</span>
+      </label>
+      <nav class="mx-auto max-w-md space-y-6">
+        
+  
+    
+    <div class="px-2">
+      <a
+        href="/note/docs/"
+        aria-label="文章"
+        
+        class="flex items-center gap-4 group bf-icon-color-hover text-neutral-700 dark:text-neutral-200">
+        
+        <span title="文章" class="text-2xl font-bold tracking-tight">
+          文章
+        </span>
+        
+      </a>
+
+      
+    </div>
+  
+    
+    <div class="px-2">
+      <a
+        href="/note/categories/"
+        aria-label="分类"
+        
+        class="flex items-center gap-4 group bf-icon-color-hover text-neutral-700 dark:text-neutral-200">
+        
+        <span title="分类" class="text-2xl font-bold tracking-tight">
+          分类
+        </span>
+        
+      </a>
+
+      
+    </div>
+  
+    
+    <div class="px-2">
+      <a
+        href="/note/tags/"
+        aria-label="标签"
+        
+        class="flex items-center gap-4 group bf-icon-color-hover text-neutral-700 dark:text-neutral-200">
+        
+        <span title="标签" class="text-2xl font-bold tracking-tight">
+          标签
+        </span>
+        
+      </a>
+
+      
+    </div>
+  
+    
+    <div class="px-2">
+      <a
+        href="/note/links/"
+        aria-label="链接"
+        
+        class="flex items-center gap-4 group bf-icon-color-hover text-neutral-700 dark:text-neutral-200">
+        
+        <span title="链接" class="text-2xl font-bold tracking-tight">
+          链接
+        </span>
+        
+      </a>
+
+      
+    </div>
+  
+
+        
+  
+
+        
+  
+    <div
+      class="flex flex-wrap items-center [&_span]:text-2xl [&_.translation_button_.icon]:text-4xl! [&_.translation_button_span]:text-base! [&_.translation_.menuhide_span]:text-sm! gap-x-6 ps-2 mt-8 pt-8 border-t bf-border-color">
+      
+
+
+      
+    </div>
+  
+
+      </nav>
+    </div>
+  
+</div>
+
+
+
+
+
+
+
+    </div>
+  </div>
+</div>
+
+
+
+
+  <script>
+    (function () {
+      var mainmenu = document.querySelector(".main-menu");
+      if (!mainmenu) return;
+
+      var path = window.location.pathname;
+      var links = mainmenu.querySelectorAll('a[href="' + path + '"]');
+
+      links.forEach(function (link) {
+        var targets = link.querySelectorAll("span");
+        targets.forEach(function (el) {
+          el.classList.add("active");
+        });
+      });
+    })();
+  </script>
+
+
+  </div>
+</div>
+
+
+<script
+  type="text/javascript"
+  src="/note/js/background-blur.min.605b3b942818f0ab5a717ae446135ec46b8ee5a2ad12ae56fb90dc2a76ce30c388f9fec8bcc18db15bd47e3fa8a09d779fa12aa9c184cf614a315bc72c6c163d.js"
+  integrity="sha512-YFs7lCgY8KtacXrkRhNexGuO5aKtEq5W&#43;5DcKnbOMMOI&#43;f7IvMGNsVvUfj&#43;ooJ13n6EqqcGEz2FKMVvHLGwWPQ=="
+  data-blur-id="menu-blur"></script>
+
+    
+    <div class="relative flex flex-col grow">
+      <main id="main-content" class="grow">
+        
+  
+  <article>
+    
+    
+      
+      
+      
+      
+        
+
+
+
+
+
+
+
+  
+  
+    
+  
+    
+  
+    
+  
+    
+  
+
+
+
+  
+  
+    
+    
+  
+
+
+
+
+  
+    
+    
+      
+      
+    
+  
+
+
+
+
+
+    <div id="hero" class="h-[150px] md:h-[200px]"></div>
+  
+  <div class="fixed inset-x-0 top-0 h-[800px] single_hero_background nozoom">
+    
+    
+    
+    <img
+      id="background-image"
+      src="/note/img/shaonv_hu_cf9043ba6f0eb3ae.png"
+      role="presentation"
+      loading="eager"
+      decoding="async"
+      fetchpriority="high"
+      class="absolute inset-0 w-full h-full object-cover"
+      >
+    <div
+      class="absolute inset-0 bg-gradient-to-t from-neutral dark:from-neutral-800 to-transparent mix-blend-normal"></div>
+    <div
+      class="absolute inset-0 opacity-60 bg-gradient-to-t from-neutral dark:from-neutral-800 to-neutral-100 dark:to-neutral-800 mix-blend-normal"></div>
+  </div>
+
+  
+      
+    
+
+    
+    <header id="single_header" class="mt-5 max-w-prose">
+      
+        <ol class="text-sm text-neutral-500 dark:text-neutral-400 print:hidden">
+  
+  
+    
+  
+    
+  
+  <li class="hidden">
+    <a class="hover:underline decoration-neutral-300 dark:underline-neutral-600" href="/note/"
+      >欢迎来到 Yang&#39;s Blogs! :tada:</a
+    ><span class="px-1 text-primary-500">/</span>
+  </li>
+
+  
+  <li class="inline">
+    <a class="hover:underline decoration-neutral-300 dark:underline-neutral-600" href="/note/docs/"
+      >文章</a
+    ><span class="px-1 text-primary-500">/</span>
+  </li>
+
+  
+  <li class="hidden">
+    <a class="hover:underline decoration-neutral-300 dark:underline-neutral-600" href="/note/docs/general_topology/topology_on_set/"
+      >集合上的拓扑</a
+    ><span class="px-1 text-primary-500">/</span>
+  </li>
+
+</ol>
+
+
+      
+      <h1 class="mt-0 text-4xl font-extrabold text-neutral-900 dark:text-neutral">
+        集合上的拓扑
+      </h1>
+      <div class="mt-1 mb-6 text-base text-neutral-500 dark:text-neutral-400 print:hidden">
+        
+
+
+
+
+
+  
+  
+
+
+
+  
+
+  
+  
+  
+    
+  
+
+  
+    
+  
+
+  
+    
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+    
+  
+
+
+  <div class="flex flex-row flex-wrap items-center">
+    
+    
+      <time datetime="2025-06-19T16:05:22&#43;08:00">2025-06-19</time><span class="px-2 text-primary-500">&middot;</span><span class="mb-[2px]">
+  <span
+    id="zen-mode-button"
+    class="text-lg hover:text-primary-500"
+    title="啟用阅读模式"
+    data-title-i18n-disable="啟用阅读模式"
+    data-title-i18n-enable="停用阅读模式">
+    <span class="inline-block align-text-bottom"><span class="relative block icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50 50" width="50px" height="50px">
+    <path fill="currentColor" d="M 12.980469 4 C 9.1204688 4 5.9804688 7.14 5.9804688 11 L 6 26 L 9.9804688 26 L 9.9804688 11 C 9.9804688 9.35 11.320469 8 12.980469 8 L 40.019531 8 C 41.679531 8 43.019531 9.35 43.019531 11 L 43.019531 39 C 43.019531 40.65 41.679531 42 40.019531 42 L 29 42 C 29 43.54 28.420938 44.94 27.460938 46 L 40.019531 46 C 43.879531 46 47.019531 42.86 47.019531 39 L 47.019531 11 C 47.019531 7.14 43.879531 4 40.019531 4 L 12.980469 4 z M 7 28 C 4.794 28 3 29.794 3 32 L 3 42 C 3 44.206 4.794 46 7 46 L 23 46 C 25.206 46 27 44.206 27 42 L 27 32 C 27 29.794 25.206 28 23 28 L 7 28 z M 7 32 L 23 32 L 23.001953 42 L 7 42 L 7 32 z"/>
+</svg></span></span>
+  </span>
+</span>
+
+    
+
+    
+    
+  </div>
+
+  
+
+  
+  
+
+  
+  
+
+
+
+      </div>
+      
+        
+  
+  
+  
+  
+  
+  
+
+  
+
+  
+
+  
+
+  
+
+      
+    </header>
+
+    
+    <section class="flex flex-col max-w-full mt-0 prose dark:prose-invert lg:flex-row">
+      
+      
+      
+      
+      
+        <div class="order-first lg:ms-auto px-0 lg:order-last lg:ps-8 lg:max-w-2xs">
+          <div class="toc ps-5 print:hidden lg:sticky lg:top-[140px]">
+            <details
+  open
+  id="TOCView"
+  class="toc-right mt-0 overflow-y-auto overscroll-contain bf-scrollbar rounded-lg -ms-5 ps-5 pe-2 hidden lg:block">
+  <summary
+    class="block py-1 text-lg font-semibold cursor-pointer bg-neutral-100 text-neutral-800 -ms-5 ps-5 dark:bg-neutral-700 dark:text-neutral-100 lg:hidden">
+    目录
+  </summary>
+  <div
+    class="min-w-[220px] py-2 border-dotted border-s-1 -ms-5 ps-5 dark:border-neutral-600">
+    <nav id="TableOfContents">
+  <ul>
+    <li><a href="#基本概念">基本概念</a></li>
+    <li><a href="#拓扑空间上的闭集">拓扑空间上的闭集</a></li>
+    <li><a href="#子空间拓扑">子空间拓扑</a></li>
+    <li><a href="#拓扑空间自由并">拓扑空间自由并</a></li>
+    <li><a href="#g-delta与f-sigma集合">G-delta与F-sigma集合</a></li>
+    <li><a href="#borel集合">Borel集合</a></li>
+  </ul>
+</nav>
+  </div>
+</details>
+<details class="toc-inside mt-0 overflow-hidden rounded-lg -ms-5 ps-5 lg:hidden">
+  <summary
+    class="py-1 text-lg font-semibold cursor-pointer bg-neutral-100 text-neutral-800 -ms-5 ps-5 dark:bg-neutral-700 dark:text-neutral-100 lg:hidden">
+    目录
+  </summary>
+  <div
+    class="py-2 border-dotted border-neutral-300 border-s-1 -ms-5 ps-5 dark:border-neutral-600">
+    <nav id="TableOfContents">
+  <ul>
+    <li><a href="#基本概念">基本概念</a></li>
+    <li><a href="#拓扑空间上的闭集">拓扑空间上的闭集</a></li>
+    <li><a href="#子空间拓扑">子空间拓扑</a></li>
+    <li><a href="#拓扑空间自由并">拓扑空间自由并</a></li>
+    <li><a href="#g-delta与f-sigma集合">G-delta与F-sigma集合</a></li>
+    <li><a href="#borel集合">Borel集合</a></li>
+  </ul>
+</nav>
+  </div>
+</details>
+
+
+<script>
+  (function () {
+    'use strict'
+
+    const SCROLL_OFFSET_RATIO = 0.33
+    const TOC_SELECTOR = '#TableOfContents'
+    const ANCHOR_SELECTOR = '.anchor'
+    const TOC_LINK_SELECTOR = 'a[href^="#"]'
+    const NESTED_LIST_SELECTOR = 'li ul'
+    const ACTIVE_CLASS = 'active'
+    let isJumpingToAnchor = false
+
+    function getActiveAnchorId(anchors, offsetRatio) {
+      const threshold = window.scrollY + window.innerHeight * offsetRatio
+      const tocLinks = [...document.querySelectorAll('#TableOfContents a[href^="#"]')]
+      const tocIds = new Set(tocLinks.map(link => link.getAttribute('href').substring(1)))
+
+      if (isJumpingToAnchor) {
+        for (let i = 0; i < anchors.length; i++) {
+          const anchor = anchors[i]
+          if (!tocIds.has(anchor.id)) continue
+          const top = anchor.getBoundingClientRect().top + window.scrollY
+          if (Math.abs(window.scrollY - top) < 100) {
+            return anchor.id
+          }
+        }
+      }
+
+      for (let i = anchors.length - 1; i >= 0; i--) {
+        const top = anchors[i].getBoundingClientRect().top + window.scrollY
+        if (top <= threshold && tocIds.has(anchors[i].id)) {
+          return anchors[i].id
+        }
+      }
+      return anchors.find(anchor => tocIds.has(anchor.id))?.id || ''
+    }
+
+    function updateTOC({ toc, anchors, links, scrollOffset, collapseInactive }) {
+      const activeId = getActiveAnchorId(anchors, scrollOffset)
+      if (!activeId) return
+
+      links.forEach(link => {
+        const isActive = link.getAttribute('href') === `#${activeId}`
+        link.classList.toggle(ACTIVE_CLASS, isActive)
+
+        if (collapseInactive) {
+          const ul = link.closest('li')?.querySelector('ul')
+          if (ul) ul.style.display = isActive ? '' : 'none'
+        }
+      })
+
+      if (collapseInactive) {
+        const activeLink = toc.querySelector(`a[href="#${CSS.escape(activeId)}"]`)
+        let el = activeLink
+        while (el && el !== toc) {
+          if (el.tagName === 'UL') el.style.display = ''
+          if (el.tagName === 'LI') el.querySelector('ul')?.style.setProperty('display', '')
+          el = el.parentElement
+        }
+      }
+    }
+
+    function initTOC() {
+      const toc = document.querySelector(TOC_SELECTOR)
+      if (!toc) return
+
+      const collapseInactive = false
+      const anchors = [...document.querySelectorAll(ANCHOR_SELECTOR)]
+      const links = [...toc.querySelectorAll(TOC_LINK_SELECTOR)]
+
+      if (collapseInactive) {
+        toc.querySelectorAll(NESTED_LIST_SELECTOR).forEach(ul => ul.style.display = 'none')
+      }
+
+      links.forEach(link => {
+        link.addEventListener('click', () => {
+          isJumpingToAnchor = true
+        })
+      })
+
+      const config = {
+        toc,
+        anchors,
+        links,
+        scrollOffset: SCROLL_OFFSET_RATIO,
+        collapseInactive
+      }
+
+      window.addEventListener('scroll', () => updateTOC(config), { passive: true })
+      window.addEventListener('hashchange', () => updateTOC(config), { passive: true })
+
+      updateTOC(config)
+    }
+
+    document.readyState === 'loading'
+      ? document.addEventListener('DOMContentLoaded', initTOC)
+      : initTOC()
+  })()
+</script>
+
+
+          </div>
+        </div>
+      
+
+
+      <div class="min-w-0 min-h-0 max-w-fit">
+        
+  <details
+    class="mt-2 mb-5 overflow-hidden rounded-lg ms-0 ps-5"
+    open>
+    
+  <summary
+    class="py-1 text-lg font-semibold cursor-pointer bg-primary-200 text-neutral-800 -ms-5 ps-5 dark:bg-primary-800 dark:text-neutral-100">
+    点集拓扑 -
+    这篇文章属于一个选集。
+  </summary>
+  
+  
+    
+      <div
+        class="py-1 border-dotted border-neutral-300 border-s-1 -ms-5 ps-5 dark:border-neutral-600">
+        <a href="/note/docs/general_topology/norms_metrics/">
+          § 1:
+          范数与度量
+        </a>
+      </div>
+    
+  
+    
+      <div
+        class="py-1 border-dotted border-neutral-300 border-s-1 -ms-5 ps-5 dark:border-neutral-600">
+        § 2:
+        本文
+      </div>
+    
+  
+    
+      <div
+        class="py-1 border-dotted border-neutral-300 border-s-1 -ms-5 ps-5 dark:border-neutral-600">
+        <a href="/note/docs/general_topology/closures_interiors_boundaries/">
+          § 3:
+          闭包、内部与边界
+        </a>
+      </div>
+    
+  
+
+
+  </details>
+
+
+        <div class="article-content max-w-prose mb-20">
+          
+
+
+<h2 class="relative group">基本概念
+    <div id="基本概念" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#%e5%9f%ba%e6%9c%ac%e6%a6%82%e5%bf%b5" aria-label="锚点">#</a>
+    </span>
+    
+</h2>
+<p>给定非空集合\(S\), 其上的<strong>拓扑</strong>是一个集族\(\tau\), 该集族由满足下列性质的\(S\)的子集构成</p>
+<ol>
+<li>\(\empty, S\in \tau\)</li>
+<li>如果\(l\subseteq \tau\), 则\([\cup\{C\in l\}] \in \tau\), 即\(\tau\)对任意并封闭</li>
+<li>如果\(F\)是\(\tau\)的有限子集, 则\([\cap \{C\in F\}]\in \tau\), 即\(\tau\)对有限交封闭</li>
+</ol>
+<p>假设\(\tau\)为\(S\)的拓扑, 则\(\tau\)中的元素称为\(S\)的<strong>开子集(开集)</strong>. 集合\(S\)和其上的拓扑\(\tau\)构成<strong>拓扑空间</strong>, 记作\((S,\tau)\)</p>
+<ol>
+<li>给定度量空间\((S,\rho)\), 令\(B_{\epsilon}(y) = \{x\in S|\rho(x,y)<\epsilon\}\). 存在拓扑
+
+$$
+    \tau_{\rho} = \{\empty\}\cup\{U\subseteq S|U是S中开球的并\}
+$$
+称\(\tau_{\rho}\)为<strong>度量诱导的拓扑</strong>, 此时, 集合\(A\subseteq S\)属于\(\tau\) 当且仅当 \(A\)在\((S,\rho)\)为开集. 注意, 存在拓扑空间, 其上的拓扑不由度量导出.</li>
+</ol>
+<p>给定拓扑空间\((S,\tau)\), 如果\(S\)上存在\(\rho\)使得\(\tau=\tau_{\rho}\), 则称\((S,\rho)\)为<strong>可度量的</strong>. 因此, 所有的拓扑空间可以分为可度量的和不可度量的</p>
+<ol>
+<li>可度量的: \(R\)上的通常(usual)拓扑, 即度量\(\rho(x,y) = |x-y|\)诱导的拓扑\(\tau_{\rho}\), 也被称为欧几里得拓扑</li>
+<li>不可度量: \((R^2,\tau=\{B\subseteq R^2 | R^2-B是可数的\}\cup\{\empty,R^2\})\) (Andre, p42)</li>
+</ol>
+<p>\((S,\tau)\)是拓扑空间,\(x\in U\), 则称开集\(U\)是\(x\)的<strong>开邻域</strong>. 如果\(U\subset T\), 则称\(T\)为\(x\)的<strong>邻域</strong>.注意, 对任何\(x\in S\), 至少有一个开邻域, 即\(S\).</p>
+<p>如果集合\(S\)有两个拓扑\(\tau_1,\tau_2\). 若\(\tau_1\subseteq \tau_2\), 称\(\tau_1\)比\(\tau_2\)更弱(更粗), 或\(\tau_2\)比\(\tau_1\)更强(更细). \((S,\tau_1) = (S,\tau_2) \iff \tau_1 = \tau_2\)</p>
+<ol>
+<li>集合\(S\)的所有子集构成拓扑\(\tau_d\), \(\tau_d\)其实就是\(S\)的幂集\(P(S)\), 该拓扑称为离散拓扑, 此时\(\{x\}\)是开集.</li>
+<li>对非空集合\(S\), \(\tau_i=\{\empty,S\}\)称为非离散拓扑</li>
+<li>对\(S\)的任何拓扑\(\tau\), 我们有\(\tau_i \subseteq \tau \subseteq \tau_d\)</li>
+<li>给定\(S\)的一组拓扑\(\{\tau_k|k\in I\}\), \(\cap_{k\in I}\tau_k\)还是\(S\)的拓扑, 即拓扑对任意交封闭.</li>
+<li>在4的基础上, \(\cup_{k\in I}\tau_k\)不一定是\(S\)的拓扑. \(\tau_1=\{\empty,S,\{b\},\{a,b\}\}\), \(\tau_2=\{\empty,S,\{c\},\{a,c\}\}\), \(\tau_1\cup\tau_2\)不是拓扑, 因为\(\{a,b,c\}\notin \tau_1\cup\tau_2\)</li>
+</ol>
+
+<h2 class="relative group">拓扑空间上的闭集
+    <div id="拓扑空间上的闭集" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#%e6%8b%93%e6%89%91%e7%a9%ba%e9%97%b4%e4%b8%8a%e7%9a%84%e9%97%ad%e9%9b%86" aria-label="锚点">#</a>
+    </span>
+    
+</h2>
+<p>给定拓扑空间\((S,\tau)\), 若\(F\subseteq S\)的补集\(S-F\)为开集, 则\(F\)为<strong>闭集</strong>. 该定义反过来意味着
+</p>
+$$
+    F\text{为闭集} \implies F=S-(S-F)\text{为闭集} \implies S-F\text{为开集} 
+$$<p>
+因此, \(F\)为闭集 等价于 \(S-F\)为开集.</p>
+<p>给定拓扑空间\((S,\tau)\)和指标集\(I\), 则</p>
+<ol>
+<li>\(\empty,S\)在\(S\)中为闭集</li>
+<li>\(\{F_i,i\in I\}\)是\(S\)中闭集, 则\(\cap\{F_i,i\in I\}\)是\(S\)中闭集</li>
+</ol>
+<ul>
+<li>只需注意到\(S-\cap F_i = \cup\{S-F_i\}\), 得证</li>
+</ul>
+<ol start="3">
+<li>\(\{F_i,i=1,\cdots,k\}\)是\(S\)中闭集, 则\(\cup\{F_i,i=1,\cdots,k\}\)是\(S\)中闭集</li>
+</ol>
+<p>我们可以<strong>用闭集定义拓扑</strong>. 给定集合\(S\)和集族\(F=\{A|A\subseteq F\subseteq S\}\), \(F\)中元素满足</p>
+<ol>
+<li>\(\empty,S\in S\)</li>
+<li>如果\(\{A_i|i\in I\}\subseteq F\), 则\(\cap\{A_i,i\in I\}\in F\)</li>
+<li>如果\(\{A_i|i=1,\cdots,k\}\subseteq F\), 则\(\cup\{A_i,i=1,\cdots,k\}\in F\)</li>
+</ol>
+<p>那么集族\(\tau = \{S-A|A \in F\}\)构成\(S\)上拓扑.</p>
+<ul>
+<li>利用德摩根律很容易证明</li>
+</ul>
+<p>事实上用闭集定义拓扑时的三条性质给出了闭集的定义.</p>
+<ul>
+<li>给定集合\(S\), \(\tau = \{A | A\subseteq S \text{且} S-A\text{为有限集}\}\cup\{S,\empty\}\)被称为confinite拓扑或Zariski拓扑</li>
+</ul>
+
+<h2 class="relative group">子空间拓扑
+    <div id="子空间拓扑" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#%e5%ad%90%e7%a9%ba%e9%97%b4%e6%8b%93%e6%89%91" aria-label="锚点">#</a>
+    </span>
+    
+</h2>
+<p>拓扑空间\((S,\tau)\), \(H\subseteq S\), 令\(\tau_H = \{U\subseteq H|U=K\cap H,K\in\tau\}\), 则\(\tau_H\)是\(H\)上拓扑.
+此外, \(F=\{A\subseteq H | A= M\cap H, M =S-K, K\in\tau\}\)包含了\((H,\tau_H)\)上所有闭集.</p>
+<ul>
+<li>易证</li>
+</ul>
+<p>此时, 称\(\tau_H\)为子空间拓扑或相对拓扑, 在这种意义下, 称\((H,\tau_H)\)为\(S\)的子空间.</p>
+<p>若\(T\)为拓扑空间\((S,\tau)\)的子集, 如果\(T\)相对于\(\tau\)既是开集又是闭集, 称\(T\)为clopen.</p>
+<p>对拓扑空间\((S,\tau)\)和子空间\((F,\tau_F)\), 对\(U\subseteq F\),如果\(U\in\tau\), 则称\(U\)在\(F\)中为\(S\)-开集, 如果\(U\in\tau_F\), 则称\(U\)在\(F\)中为\(F\)-开集. 注意, 若\(U\)为\(F\)-开集, \(F\)为\(S\)-开集, 则\(U\)为\(S\)-开集(见\(\tau_F\)定义)</p>
+
+<h2 class="relative group">拓扑空间自由并
+    <div id="拓扑空间自由并" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#%e6%8b%93%e6%89%91%e7%a9%ba%e9%97%b4%e8%87%aa%e7%94%b1%e5%b9%b6" aria-label="锚点">#</a>
+    </span>
+    
+</h2>
+<p>令\(\{S_i,i\in I\}\)是一组拓扑空间, 对每个\(S_i\)定义空间\(S_i^*=\{i\}\times S_i\), 指标\(i\)的引入是为了保证\(i\neq j\)时有\(S_i^*\neq S_j^*\). 定义空间\(\{S_i,i\in I\}\)的自由并(直和或自由和或拓扑直和)为
+</p>
+$$
+    \sum_{i\in I}S_i^* = \cup\{S_i^*,i\in I\}
+$$<p>
+此外, \(U\in\sum_{i\in I}S_i^* \)为开集当且仅当对每个\(i\in I\), \(U\cap S_i^*\)为开集. 由此定义的拓扑称为离散并(disjoint union)拓扑.</p>
+<ul>
+<li>Andre, p52给出一个例子比较子空间拓扑和离散并拓扑</li>
+</ul>
+
+<h2 class="relative group">G-delta与F-sigma集合
+    <div id="g-delta与f-sigma集合" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#g-delta%e4%b8%8ef-sigma%e9%9b%86%e5%90%88" aria-label="锚点">#</a>
+    </span>
+    
+</h2>
+<p>给定拓扑空间\((S,\tau)\), 其上至多可数个开集的交集被称为\(G_{\delta}\)集合, 其上至多可数个闭集的并集被称为\(F_{\sigma}\)集合. 这两类集合都不需要是开集或者闭集.</p>
+<ul>
+<li>装备了寻常拓扑的\(R\), \([2,7]= \cap\{2-1/n,7+1/n | n=1,2,\cdots\}\)既是\(G_{\delta}\)集又是\(F_{\sigma}\)集合.</li>
+</ul>
+<p>拓扑空间\((S,\tau)\), 假设\(F\)是一个\(F_{\sigma}\), \(G\)是一个\(G_{\delta}\), 则</p>
+<ol>
+<li>\(F^c\)是一个\(G_{\delta}\), \(G^c\)是一个\(F_{\sigma}\)</li>
+</ol>
+<ul>
+<li>\(F=\cup\{K_i|i=1,2,\cdots,K_i\text{为闭集}\}\), 注意到\(S-F=S-(\cup\{K_i\}) = \cap\{S-K_i\} = \text{一个}G_{\delta}\)</li>
+</ul>
+<ol start="2">
+<li>存在闭子集序列\(\{F_i,i=1,2,3\cdots\}\)使得\(F_i\subseteq F_{i+1}\)且\(F=\cup\{F_i,i=1,2,3\cdots\}\)</li>
+</ol>
+<ul>
+<li>实分析里有一个类似的</li>
+</ul>
+<ol start="3">
+<li>存在非增的开子集序列\(\{G_i,i=1,2,3\cdots\}\)使得\(G_{i+1}\subseteq G_{i}\)且\(G=\cap\{G_i,i=1,2,3\cdots\}\)</li>
+<li>\(\mathcal{F}\)是\(S\)的所有\(F_{\sigma}\)的集合, \(\{F_{i},i=1,2,3\cdots\}\subseteq \mathcal{F}\)且有至多可数个元素, 则\(\cup\{F_i|i=1,2,3,\cdots\}\in \mathcal{F}\)且\(\cap\{F_i|i=1,2,3,\cdots,k\}\in \mathcal{F}\)</li>
+</ol>
+<ul>
+<li>\(\cup_{j=1}^{\infty}[\cup\{F_{(i,j)}|i=1,2,3,\cdots\}]=\cup\{F_{(i,j)}|(i,j)\in N\times N\}\), \(N\times N\)可数</li>
+<li>\(\cap_{i=1}^{k}[\cup_{j=1}^{\infty}\{F_{(i,j)}\}]=\cup_{(j_1,\dots,j_k)\in N\times\N\dots\N}\{F_{(1,j_1)}\cap\cdots F_{(k,j_k)}\}\), \(N\times N\cdots\times N\)可数</li>
+</ul>
+<ol start="5">
+<li>\(\mathcal{G}\)是\(S\)的所有\(G_{\delta}\)的集合,\(\{G_{i},i=1,2,3\cdots\}\subseteq \mathcal{G}\)且有至多可数个元素,  则\(\cap\{G_i|i=1,2,3,\cdots\}\in \mathcal{G}\)且\(\cup\{G_i|i=1,2,3,\cdots,k\}\in \mathcal{G}\)</li>
+</ol>
+
+<h2 class="relative group">Borel集合
+    <div id="borel集合" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#borel%e9%9b%86%e5%90%88" aria-label="锚点">#</a>
+    </span>
+    
+</h2>
+<p>\(S\)的幂集\(\mathcal{P}(S)\)的子集\(\mathcal{F}\)构成一个\(\sigma\)-环, 如果它满足</p>
+<ol>
+<li>对任何\(F\in \mathcal{F}\), \(S-F \in \mathcal{F}\), 即对补封闭</li>
+<li>对任何\(\{F_i\}\subseteq \mathcal{F}\), \(\cup\{F_i\}\in \mathcal{F}\)，即对可数并封闭</li>
+</ol>
+<p>给定拓扑空间\((S,\tau)\), \(\mathcal{B}=\cap\{\mathcal{F}\subseteq \mathcal{P}(S)|\mathcal{F}\text{为}\sigma\text{环}且\tau\subseteq \mathcal{F}\}\)是包含\(\tau\)的唯一且最小的\(\sigma\)环, 称\(\mathcal{B}\)为\(S\)的Borel集组成的族, 其每个元素都是一个Borel集.\(\mathcal{B}\)具有下列性质(Andre,p57)</p>
+<ol>
+<li>包含\(\tau\)</li>
+<li>对补封闭</li>
+<li>对可数并和可数交封闭</li>
+<li>包含所有的\(G_{\delta}\)和\(F_{\sigma}\)</li>
+</ol>
+
+          
+          
+          
+        </div>
+        
+        
+  <details class="mt-2 mb-5 overflow-hidden rounded-lg ms-0 ps-5">
+    
+  <summary
+    class="py-1 text-lg font-semibold cursor-pointer bg-primary-200 text-neutral-800 -ms-5 ps-5 dark:bg-primary-800 dark:text-neutral-100">
+    点集拓扑 -
+    这篇文章属于一个选集。
+  </summary>
+  
+  
+    
+      <div
+        class="py-1 border-dotted border-neutral-300 border-s-1 -ms-5 ps-5 dark:border-neutral-600">
+        <a href="/note/docs/general_topology/norms_metrics/">
+          § 1:
+          范数与度量
+        </a>
+      </div>
+    
+  
+    
+      <div
+        class="py-1 border-dotted border-neutral-300 border-s-1 -ms-5 ps-5 dark:border-neutral-600">
+        § 2:
+        本文
+      </div>
+    
+  
+    
+      <div
+        class="py-1 border-dotted border-neutral-300 border-s-1 -ms-5 ps-5 dark:border-neutral-600">
+        <a href="/note/docs/general_topology/closures_interiors_boundaries/">
+          § 3:
+          闭包、内部与边界
+        </a>
+      </div>
+    
+  
+
+
+  </details>
+
+
+        
+
+        
+
+      </div>
+    </section>
+
+    
+    <footer class="pt-8 max-w-prose print:hidden">
+      
+  
+    
+    
+    
+      
+      
+    
+    <div class="pt-8">
+      <hr class="border-dotted border-neutral-300 dark:border-neutral-600">
+      <div class="flex justify-between pt-3">
+        <span class="flex flex-col">
+          
+            <a
+              class="flex text-neutral-700 hover:text-primary-600 dark:text-neutral dark:hover:text-primary-400"
+              href="/note/docs/general_topology/closures_interiors_boundaries/">
+              <span class="leading-6">
+                <span class="inline-block rtl:rotate-180">&larr;</span>&ensp;闭包、内部与边界
+              </span>
+            </a>
+            
+              <span class="ms-6 mt-1 text-xs text-neutral-500 dark:text-neutral-400">
+                <time datetime="2025-06-23T12:46:09&#43;08:00">2025-06-23</time>
+              </span>
+            
+          
+        </span>
+        <span class="flex flex-col items-end">
+          
+            <a
+              class="flex text-right text-neutral-700 hover:text-primary-600 dark:text-neutral dark:hover:text-primary-400"
+              href="/note/docs/general_topology/norms_metrics/">
+              <span class="leading-6">
+                范数与度量&ensp;<span class="inline-block rtl:rotate-180">&rarr;</span>
+              </span>
+            </a>
+            
+              <span class="me-6 mt-1 text-xs text-neutral-500 dark:text-neutral-400">
+                <time datetime="2025-06-17T13:13:50&#43;08:00">2025-06-17</time>
+              </span>
+            
+          
+        </span>
+      </div>
+    </div>
+  
+
+
+      
+    </footer>
+  </article>
+
+        
+
+
+  
+
+
+
+
+
+
+<div
+  id="scroll-to-top"
+  class="fixed bottom-6 end-6 z-50 transform translate-y-4 opacity-0 duration-200">
+  <a
+    href="#the-top"
+    class="pointer-events-auto flex h-12 w-12 items-center justify-center rounded-full bg-neutral/50 text-xl text-neutral-700 hover:text-primary-600 dark:bg-neutral-800/50 dark:text-neutral dark:hover:text-primary-400"
+    aria-label="返回顶部"
+    title="返回顶部">
+    &uarr;
+  </a>
+</div>
+
+      </main><footer id="site-footer" class="py-10 print:hidden">
+  
+  
+    
+  
+  <div class="flex items-center justify-between">
+    
+    
+      <p class="text-sm text-neutral-500 dark:text-neutral-400">
+          &copy;
+          2026
+          Yang
+      </p>
+    
+
+    
+    
+      <p class="text-xs text-neutral-500 dark:text-neutral-400">
+        
+        
+        由 <a class="hover:underline hover:decoration-primary-400 hover:text-primary-500"
+          href="https://gohugo.io/" target="_blank" rel="noopener noreferrer">Hugo</a> &amp; <a class="hover:underline hover:decoration-primary-400 hover:text-primary-500"
+          href="https://blowfish.page/" target="_blank" rel="noopener noreferrer">Blowfish</a> 强力驱动
+      </p>
+    
+  </div>
+  
+    <script>
+      mediumZoom(document.querySelectorAll("img:not(.nozoom)"), {
+        margin: 24,
+        background: "rgba(0,0,0,0.5)",
+        scrollOffset: 0,
+      });
+    </script>
+  
+  
+  
+</footer>
+<div
+  id="search-wrapper"
+  class="invisible fixed inset-0 flex h-screen w-screen cursor-default flex-col bg-neutral-500/50 p-4 backdrop-blur-sm dark:bg-neutral-900/50 sm:p-6 md:p-[10vh] lg:p-[12vh] z-500"
+  data-url="http://localhost:1313/note/">
+  <div
+    id="search-modal"
+    class="flex flex-col w-full max-w-3xl min-h-0 mx-auto border rounded-md shadow-lg top-20 border-neutral-200 bg-neutral dark:border-neutral-700 dark:bg-neutral-800">
+    <header class="relative z-10 flex items-center justify-between flex-none px-2">
+      <form class="flex items-center flex-auto min-w-0">
+        <div class="flex items-center justify-center w-8 h-8 text-neutral-400">
+          <span class="relative block icon"><svg aria-hidden="true" focusable="false" data-prefix="fas" data-icon="search" class="svg-inline--fa fa-search fa-w-16" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="currentColor" d="M505 442.7L405.3 343c-4.5-4.5-10.6-7-17-7H372c27.6-35.3 44-79.7 44-128C416 93.1 322.9 0 208 0S0 93.1 0 208s93.1 208 208 208c48.3 0 92.7-16.4 128-44v16.3c0 6.4 2.5 12.5 7 17l99.7 99.7c9.4 9.4 24.6 9.4 33.9 0l28.3-28.3c9.4-9.4 9.4-24.6.1-34zM208 336c-70.7 0-128-57.2-128-128 0-70.7 57.2-128 128-128 70.7 0 128 57.2 128 128 0 70.7-57.2 128-128 128z"/></svg>
+</span>
+        </div>
+        <input
+          type="search"
+          id="search-query"
+          class="flex flex-auto h-12 mx-1 bg-transparent appearance-none focus:outline-dotted focus:outline-2 focus:outline-transparent"
+          placeholder="搜索"
+          tabindex="0">
+      </form>
+      <button
+        id="close-search-button"
+        class="flex items-center justify-center w-8 h-8 text-neutral-700 hover:text-primary-600 dark:text-neutral dark:hover:text-primary-400"
+        title="关闭 (Esc)">
+        <span class="relative block icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><path fill="currentColor" d="M310.6 361.4c12.5 12.5 12.5 32.75 0 45.25C304.4 412.9 296.2 416 288 416s-16.38-3.125-22.62-9.375L160 301.3L54.63 406.6C48.38 412.9 40.19 416 32 416S15.63 412.9 9.375 406.6c-12.5-12.5-12.5-32.75 0-45.25l105.4-105.4L9.375 150.6c-12.5-12.5-12.5-32.75 0-45.25s32.75-12.5 45.25 0L160 210.8l105.4-105.4c12.5-12.5 32.75-12.5 45.25 0s12.5 32.75 0 45.25l-105.4 105.4L310.6 361.4z"/></svg>
+</span>
+      </button>
+    </header>
+    <section class="flex-auto px-2 overflow-auto">
+      <ul id="search-results">
+        
+      </ul>
+    </section>
+  </div>
+</div>
+
+    </div>
+  </body>
+  
+</html>
